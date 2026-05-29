@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+    <script>pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.worker.min.js';</script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <i class="fa-solid fa-bolt text-accent"></i>
+                <span>LifeDash</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-link active" data-module="dashboard">
+                    <i class="fa-solid fa-chart-pie"></i> Dashboard
+                </a>
+                <a href="#" class="nav-link" data-module="timetable">
+                    <i class="fa-solid fa-calendar-days"></i> Timetable
+                </a>
+                <a href="#" class="nav-link" data-module="focus">
+                    <i class="fa-solid fa-stopwatch"></i> Study Focus
+                </a>
+                <a href="#" class="nav-link" data-module="habits">
+                    <i class="fa-solid fa-check-double"></i> Habit Tracker
+                </a>
+                <a href="#" class="nav-link" data-module="plants">
+                    <i class="fa-solid fa-seedling"></i> Plant Growth
+                </a>
+                <a href="#" class="nav-link" data-module="reading">
+                    <i class="fa-solid fa-book-open"></i> Reading Mode
+                </a>
+                <a href="#" class="nav-link" data-module="fitness">
+                    <i class="fa-solid fa-dumbbell"></i> Fitness
+                </a>
+                <a href="#" class="nav-link" data-module="diet">
+                    <i class="fa-solid fa-apple-whole"></i> Diet & Water
+                </a>
+                <a href="#" class="nav-link" data-module="mindset">
+                    <i class="fa-solid fa-brain"></i> Mindset
+                </a>
+                <a href="#" class="nav-link" data-module="journal">
+                    <i class="fa-solid fa-pen-nib"></i> Journal
+                </a>
+                <a href="#" class="nav-link" data-module="progress">
+                    <i class="fa-solid fa-chart-simple"></i> Progress
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-nav">
+                <h1 id="module-title">Dashboard</h1>
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=User&background=0D8ABC&color=fff" alt="Profile" />
+                </div>
+            </header>
+            <div id="module-container" class="module-wrapper">
+                <!-- Dynamic Content Loading -->
+            </div>
+        </main>
+
+        <!-- Notifications Container -->
+        <div id="notifications-container"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/store.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/modules/dashboard.js"></script>
+    <script src="js/modules/timetable.js"></script>
+    <script src="js/modules/focus.js"></script>
+    <script src="js/modules/habits.js"></script>
+    <script src="js/modules/plants.js"></script>
+    <script src="js/modules/reading.js"></script>
+    <script src="js/modules/fitness.js"></script>
+    <script src="js/modules/diet.js"></script>
+    <script src="js/modules/mindset.js"></script>
+    <script src="js/modules/journal.js"></script>
+    <script src="js/modules/progress.js"></script>
+</body>
+
+</html>
